@@ -1,0 +1,185 @@
+/* Seedance2 去水印助手 - 样式文件 */
+
+/* 下载按钮样式 */
+.seedance2-download-btn {
+    position: absolute !important;
+    top: 10px !important;
+    right: 10px !important;
+    z-index: 9999 !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 8px 12px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4) !important;
+    transition: all 0.3s ease !important;
+    backdrop-filter: blur(10px) !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    line-height: 1 !important;
+    text-decoration: none !important;
+    outline: none !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+.seedance2-download-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.6) !important;
+}
+
+.seedance2-download-btn:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4) !important;
+}
+
+.seedance2-download-btn:disabled {
+    opacity: 0.7 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+/* 加载动画 */
+.seedance2-download-btn .loading-spinner {
+    width: 14px !important;
+    height: 14px !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    border-top: 2px solid white !important;
+    border-radius: 50% !important;
+    animation: seedance2-spin 1s linear infinite !important;
+}
+
+@keyframes seedance2-spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 按钮图标样式 */
+.seedance2-download-btn svg {
+    width: 16px !important;
+    height: 16px !important;
+    stroke: currentColor !important;
+    stroke-width: 2 !important;
+    fill: none !important;
+}
+
+/* 成功状态样式 */
+.seedance2-download-btn.success {
+    background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%) !important;
+}
+
+/* 错误状态样式 */
+.seedance2-download-btn.error {
+    background: linear-gradient(135deg, #f87171 0%, #ef4444 100%) !important;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .seedance2-download-btn {
+        padding: 6px 10px !important;
+        font-size: 11px !important;
+        top: 8px !important;
+        right: 8px !important;
+    }
+    
+    .seedance2-download-btn svg {
+        width: 14px !important;
+        height: 14px !important;
+    }
+}
+
+/* 确保按钮在各种容器中都能正确显示 */
+[class*="video"] {
+    position: relative !important;
+}
+
+[class*="image"] {
+    position: relative !important;
+}
+
+[class*="media"] {
+    position: relative !important;
+}
+
+[class*="player"] {
+    position: relative !important;
+}
+
+/* 防止按钮被其他元素遮挡 */
+.seedance2-download-btn {
+    pointer-events: auto !important;
+}
+
+/* 暗色主题适配 */
+@media (prefers-color-scheme: dark) {
+    .seedance2-download-btn {
+        background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%) !important;
+        box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4) !important;
+    }
+    
+    .seedance2-download-btn:hover {
+        box-shadow: 0 6px 16px rgba(79, 70, 229, 0.6) !important;
+    }
+}
+
+/* 高对比度模式适配 */
+@media (prefers-contrast: high) {
+    .seedance2-download-btn {
+        background: #000 !important;
+        color: #fff !important;
+        border: 2px solid #fff !important;
+        box-shadow: none !important;
+    }
+    
+    .seedance2-download-btn:hover {
+        background: #fff !important;
+        color: #000 !important;
+        box-shadow: none !important;
+    }
+}
+
+/* 减少动画模式适配 */
+@media (prefers-reduced-motion: reduce) {
+    .seedance2-download-btn {
+        transition: none !important;
+    }
+    
+    .seedance2-download-btn:hover {
+        transform: none !important;
+    }
+    
+    .loading-spinner {
+        animation: none !important;
+    }
+}
+
+/* 确保按钮文字不被选中 */
+.seedance2-download-btn * {
+    user-select: none !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+}
+
+/* 防止按钮影响页面布局 */
+.seedance2-download-btn {
+    position: absolute !important;
+    margin: 0 !important;
+    float: none !important;
+    clear: none !important;
+}
+
+/* 确保按钮在所有浏览器中都能正确显示 */
+.seedance2-download-btn {
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    box-sizing: border-box !important;
+}

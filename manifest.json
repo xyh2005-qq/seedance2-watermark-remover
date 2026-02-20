@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Seedance2 去水印助手",
+  "version": "1.0.0",
+  "description": "专门针对即梦 AI 的无水印下载工具，一键获取高质量原始视频和图片",
+  
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  
+  "host_permissions": [
+    "https://jimeng.jianying.com/*",
+    "https://*.jimeng.jianying.com/*"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": [
+        "https://jimeng.jianying.com/*",
+        "https://*.jimeng.jianying.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Seedance2 去水印助手",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*"],
+      "matches": ["https://jimeng.jianying.com/*"]
+    }
+  ]
+}
